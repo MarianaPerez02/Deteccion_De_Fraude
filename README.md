@@ -49,10 +49,10 @@ Deteccion_Fraude/
 
 ## Instalación
 
-### 1. Clonar el repositorio o navegar al directorio del proyecto
-
+### 1. Clonar el repositorio
 ```bash
-cd "c:\Users\yorie\Downloads\Ciencia de Datos\corte 3\Proyecto\Deteccion_Fraude"
+git clone https://github.com/MarianaPerez02/Deteccion_De_Fraude.git
+cd Deteccion_De_Fraude
 ```
 
 ### 2. Crear un entorno virtual (recomendado)
